@@ -1,0 +1,5 @@
+# Игнор для лабы 4
+measurement_project/.venv/
+measurement_project/**/__pycache__/
+measurement_project/**/*.pyc
+measurement_project/**/*.log
