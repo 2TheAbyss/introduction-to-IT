@@ -3,3 +3,7 @@ measurement_project/.venv/
 measurement_project/**/__pycache__/
 measurement_project/**/*.pyc
 measurement_project/**/*.log
+#Игнор для лабы 6
+task_manager/**/.venv/
+task_manager/**/__pycache__/
+task_manager/**/*.pyc
