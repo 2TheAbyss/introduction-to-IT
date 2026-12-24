@@ -1,0 +1,4 @@
+{
+  "input_file": "data/measurements2.txt",
+  "log_file": "logs/app.log"
+}

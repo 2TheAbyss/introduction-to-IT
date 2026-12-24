@@ -1,0 +1,11 @@
+nums = [5, 2, 8, 1, 7, 3, 6, 4]
+print("Количество:", len(nums))
+print("Сумма:", sum(nums))
+print("Минимум:", min(nums))
+print("Максимум:", max(nums))
+print("Среднее:", sum(nums) / len(nums))
+sorted_copy = sorted(nums)
+print("sorted(nums):", sorted_copy)
+print("Исходный после sorted():", nums)
+nums.sort()
+print("Исходный после nums.sort():", nums)

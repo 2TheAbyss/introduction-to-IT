@@ -132,7 +132,7 @@ def main():
 
     print("\n=== Поиск по марке Xiaomi ===")
     for vehicle in garage.find_by_brand("Xiaomi"):
-        print(vehicle.get_info())
+        print(f"результаты поиска{vehicle.get_info()}")
 
     print("\n=== Общий список vehicles (полиморфизм) ===")
     vehicles = [car, truck, motorcycle, xiaomi]
